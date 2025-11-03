@@ -1,2 +1,4 @@
 # Mobile-Network-QoE-Prediction
-Predicting mobile users’ Quality of Experience (QoE) while streaming videos using the PoQeMoN QoE Dataset. The project applies data analysis and machine learning to identify key network factors (latency, bitrate, packet loss) influencing QoE and to build models for proactive network optimization.
+This project focuses on predicting the Quality of Experience (QoE) perceived by mobile users while streaming videos over different network conditions. Using the PoQeMoN QoE Dataset, which captures YouTube-like video streaming sessions on Android devices under diverse network and environmental settings, the goal is to build machine learning models capable of estimating user satisfaction levels based on measurable network parameters such as latency, throughput, and packet loss.
+
+Through exploratory data analysis, feature engineering, and model experimentation, the project aims to identify the key factors that most influence QoE and to develop predictive systems that can support network optimization, adaptive bitrate streaming, and proactive service quality management.
